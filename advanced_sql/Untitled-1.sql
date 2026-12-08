@@ -1,0 +1,3 @@
+SELECT '2025-11-17' :: DATE,
+'false'::BOOLEAN,
+'1234'::INTEGER;
